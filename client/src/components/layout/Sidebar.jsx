@@ -1,8 +1,9 @@
-import { Link, useLocation } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { LayoutDashboard, Users, BarChart2, LogOut, Award, LayoutGrid, Sparkles } from 'lucide-react';
 
 const Sidebar = () => {
   const location = useLocation();
+  const navigate = useNavigate();
 
   const isActive = (path) => {
     return location.pathname === path;
@@ -62,12 +63,13 @@ const Sidebar = () => {
             </Link>
           );
         })}
-        <div className="p-4border-[#3A7CA5]">
-          <button className="flex items-center gap-3 px-5 py-3 w-full text-blue-100 hover:text-white hover:bg-[#326B91] rounded-lg transition-colors">
-            <LogOut size={20} />
-            <span className="font-medium text-sm">Logout</span>
-          </button>
-        </div>
+        <button
+          onClick={() => navigate('/thank-you')}
+          className="flex items-center gap-3 px-5 py-3 w-full text-blue-100 hover:text-white hover:bg-[#326B91] rounded-lg transition-colors"
+        >
+          <LogOut size={20} />
+          <span className="font-medium text-sm">Exit</span>
+        </button>
       </nav>
 
       {/* Logout */}
