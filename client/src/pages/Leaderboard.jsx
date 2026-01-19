@@ -66,16 +66,22 @@ const Leaderboard = () => {
           {tableData.map(user => (
             <div
               key={user.rank}
-              className="grid grid-cols-[0.5fr_100px_1fr_0.8fr_1fr] px-6 py-4 border-b last:border-none items-center hover:bg-slate-50 cursor-pointer"
+              className="grid grid-cols-[0.5fr_100px_1fr_0.8fr_1fr] px-6 py-3 border-b last:border-none items-center hover:bg-slate-50 cursor-pointer"
               onClick={() => setSelectedUser(user)}
             >
               <div className="font-medium">{user.rank}</div>
 
-              <div className="w-8 h-8 rounded-full overflow-hidden">
-                <img
-                  src={user.image}
-                  alt={user.name}
-                />
+              <div className="w-10 h-10 rounded-full overflow-hidden flex items-center justify-center bg-slate-200">
+                {user.image ? (
+                  <img
+                    src={user.image}
+                    alt={user.name}
+                  />
+                ) : (
+                  <span className="text-xs font-bold text-slate-500">
+                    {user.name?.split(/[\.\s]/).map(n => n[0]).join('').toUpperCase().slice(0, 2)}
+                  </span>
+                )}
               </div>
 
               <span className="text-black font-medium">
