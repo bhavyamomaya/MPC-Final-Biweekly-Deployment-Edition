@@ -10,7 +10,7 @@ const LeaderboardCard = ({ user, onClick }) => {
       {/* Rank / Medal */}
       <div className="absolute top-3 left-4">
         {isTop3 ? (
-          <span className="text-2xl">
+          <span className="text-4xl">
             {user.rank === 1 && "🥇"}
             {user.rank === 2 && "🥈"}
             {user.rank === 3 && "🥉"}
@@ -23,12 +23,18 @@ const LeaderboardCard = ({ user, onClick }) => {
       </div>
 
       {/* Avatar */}
-      <div className="w-20 h-20 rounded-full overflow-hidden mb-3">
-        <img
-          src={`https://api.dicebear.com/7.x/avataaars/svg?seed=${user.name}`}
-          alt={user.name}
-          className="w-full h-full object-cover"
-        />
+      <div className="w-20 h-20 rounded-full overflow-hidden mb-3 flex items-center justify-center bg-slate-200">
+        {user.image ? (
+          <img
+            src={user.image}
+            alt={user.name}
+            className="w-full h-full object-cover"
+          />
+        ) : (
+          <span className="text-xl font-bold text-slate-500">
+            {user.name?.split(/[\.\s]/).map(n => n[0]).join('').toUpperCase().slice(0, 2)}
+          </span>
+        )}
       </div>
 
       {/* Name */}
