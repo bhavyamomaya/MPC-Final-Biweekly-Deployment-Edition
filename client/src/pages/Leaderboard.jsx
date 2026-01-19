@@ -30,8 +30,7 @@ const Leaderboard = () => {
   const tableData = leaderboardData.filter(user => user.rank > 9);
 
   return (
-    <div className="bg-[#2B5F82] min-h-screen">
-      <div className="bg-[#F7F9FB] rounded-3xl p-10 shadow-lg max-h-screen overflow-y-scroll">
+    <div className="page-container bg-[#F7F9FB] rounded-3xl p-10 shadow-lg h-full overflow-y-auto">
 
         {/* Page Title */}
         <h2 className="text-[#2F6F99] text-3xl font-bold mb-10 ml-12">
@@ -91,7 +90,6 @@ const Leaderboard = () => {
             </div>
           ))}
         </div>
-      </div>
 
       {/* Modal */}
       {selectedUser && (

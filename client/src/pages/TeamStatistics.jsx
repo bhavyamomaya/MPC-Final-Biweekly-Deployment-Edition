@@ -14,8 +14,7 @@ const TeamStatistics = () => {
   ];
 
   return (
-    <div className="bg-[#2B5F82] min-h-screen">
-      <div className="bg-[#F7F9FB] rounded-3xl p-10 shadow-lg max-h-screen overflow-y-scroll">
+    <div className="page-container bg-[#F7F9FB] rounded-3xl p-10 shadow-lg h-full overflow-y-auto">
         {/* Header */}
         <div className="flex justify-between items-center mb-6">
           <h1 className="text-2xl font-bold text-[#2B5F82]">Team Statistics</h1>
@@ -86,7 +85,6 @@ const TeamStatistics = () => {
                </tbody>
              </table>
         </div>
-      </div>
       </div>
     </div>
   );
