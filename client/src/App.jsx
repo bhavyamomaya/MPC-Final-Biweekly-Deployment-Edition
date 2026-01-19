@@ -9,11 +9,11 @@ function App() {
   return (
     <Routes>
       <Route element={<MainLayout />}>
-        <Route path="/" element={<Leaderboard />} />
-        <Route path="/activities" element={<TeamActivities />} />
-        <Route path="/statistics" element={<TeamStatistics />} />
-        {/* <Route path="/cards" element={<TeamCards />} /> */}
-        <Route path="/whats-new" element={<WhatsNew />} />
+          <Route path="/" element={<Leaderboard />} />
+          <Route path="/activities" element={<TeamActivities />} />
+          <Route path="/statistics" element={<TeamStatistics />} />
+          {/* <Route path="/cards" element={<TeamCards />} /> */}
+          <Route path="/whats-new" element={<WhatsNew />} />
       </Route>
     </Routes>
   )
