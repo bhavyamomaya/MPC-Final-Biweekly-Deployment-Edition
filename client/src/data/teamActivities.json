@@ -1,0 +1,72 @@
+{
+    "activities": [
+        {
+            "id": 1,
+            "name": "MPC",
+            "title": "Member of Parliament's Corner",
+            "description": "MPC is Members of Parliament's corner. It has views for Admin, Senior Leader, MP, and Citizen. It provides insights on Seva activities, with MPs earning scores based on initiatives, and events.",
+            "details": "MPC User Story Review for Sprint 15 (Admin View - Leaderboard tabs)\nPerformed 7 rounds of sanities on UAT against the new User Story\nPerformed 78 rounds of daily sanity on production environment\nRegression Testing\nWrote test case scenarios for Admin Leaderboard tabs\nTest Cases Created: 59\nTest Cases Updated: 142\nTest Cases Deleted: 0\nTotal Number of Test Cases: 2,693 (~200 TC per member)"
+        },
+        {
+            "id": 2,
+            "name": "Daily Prod Sanity",
+            "title": "Daily Prod Sanity",
+            "description": "Daily production sanity testing ensures that critical functionalities are verified on the production environment every day.",
+            "details": "Daily Production Sanity Testing\nPerformed 78 rounds of daily sanity on production environment\nCritical flows verified:\n- Login/Authentication\n- Dashboard Loading\n- User Profile Management\n- Report Generation\n- Data Sync Validation\nTotal defects found: 12\nDefects resolved: 10\nPending fixes: 2"
+        },
+        {
+            "id": 3,
+            "name": "NaMo Transcript",
+            "title": "NaMo Transcript",
+            "description": "NaMo Transcript handles transcription services for various NaMo related content and communications.",
+            "details": "NaMo Transcript Testing Activities\nVerified transcription accuracy for 50+ audio files\nTested multi-language support:\n- Hindi\n- English\n- Regional languages\nAPI Integration Testing completed\nPerformance benchmarking done\nTest Cases Created: 45\nTest Cases Passed: 43\nDefects Logged: 5"
+        },
+        {
+            "id": 4,
+            "name": "NaMo AI",
+            "title": "NaMo AI",
+            "description": "NaMo AI is an artificial intelligence platform for various automated tasks and insights.",
+            "details": "NaMo AI Platform Testing\nAI Model validation completed\nChatbot response accuracy: 94%\nTested features:\n- Natural Language Processing\n- Intent Recognition\n- Response Generation\n- Context Handling\nTest Cases Created: 78\nTest Cases Executed: 75\nPass Rate: 96%"
+        },
+        {
+            "id": 5,
+            "name": "NaMo AI Daily check",
+            "title": "NaMo AI Daily Check",
+            "description": "Daily automated checks for NaMo AI platform to ensure system health and performance.",
+            "details": "NaMo AI Daily Health Checks\nAutomated test execution: 150 runs/day\nSystem uptime verified: 99.9%\nAPI response time: < 200ms\nDatabase sync validation\nCache performance monitoring\nAlert system verification\nDaily reports generated: 30\nAnomalies detected: 3\nIssues escalated: 1"
+        },
+        {
+            "id": 6,
+            "name": "NM App Revamp",
+            "title": "NM App Revamp",
+            "description": "The NM App Revamp project focuses on modernizing and enhancing the NaMo mobile application.",
+            "details": "NM App Revamp Testing\nUI/UX Testing completed\nNew features tested:\n- Redesigned Dashboard\n- Enhanced Navigation\n- Push Notifications\n- Offline Mode\n- Performance Improvements\nTest Cases Created: 120\nRegression Testing: Complete\nDevice compatibility verified: 25+ devices\nOS versions tested: Android 10-14, iOS 14-17"
+        },
+        {
+            "id": 7,
+            "name": "11th Anniversary",
+            "title": "11th Anniversary",
+            "description": "Special project for celebrating the 11th anniversary with various activities and events.",
+            "details": "11th Anniversary Event Testing\nLanding page verified\nEvent registration flow tested\nLive streaming integration checked\nFeatures tested:\n- Event countdown timer\n- Registration forms\n- Gallery updates\n- Social media integration\nLoad testing completed\nExpected users: 100,000+\nStress test passed"
+        },
+        {
+            "id": 8,
+            "name": "Jio Genie",
+            "title": "Jio Genie",
+            "description": "Jio Genie is an AI-powered assistant for Jio services and customer support.",
+            "details": "Jio Genie Testing Activities\nVoice assistant testing completed\nNatural language understanding: 92%\nFeatures validated:\n- Voice commands\n- Service queries\n- Bill payments\n- Plan recommendations\n- Troubleshooting assistance\nIntegration testing with Jio services\nTest Cases: 85\nPassed: 82\nFailed: 3"
+        },
+        {
+            "id": 9,
+            "name": "Extra Activities",
+            "title": "Extra Activities",
+            "description": "Additional activities and projects that support the main initiatives.",
+            "details": "Additional Testing Activities\nDocumentation updates\nKnowledge base articles created: 15\nTraining sessions conducted: 3\nTeam coordination meetings: Weekly\nCross-project support provided\nTest environment maintenance\nTool upgrades and configurations\nSprint planning participation\nRetrospective insights shared"
+        }
+    ],
+    "sanityCount": {
+        "mpc": 7,
+        "namoEngagements": 15,
+        "jioJoin": 9
+    }
+}
