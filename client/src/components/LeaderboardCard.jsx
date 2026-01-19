@@ -25,7 +25,7 @@ const LeaderboardCard = ({ user, onClick }) => {
       {/* Avatar */}
       <div className="w-20 h-20 rounded-full overflow-hidden mb-3">
         <img
-          src={`https://api.dicebear.com/7.x/avataaars/svg?seed=${user.name}`}
+          src={user.image}
           alt={user.name}
           className="w-full h-full object-cover"
         />

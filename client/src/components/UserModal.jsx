@@ -18,15 +18,18 @@ const UserModal = ({ user, onClose }) => {
                     <X size={24} strokeWidth={3} />
                 </button>
 
-                {/* Avatar Section with Pink Glow */}
-                <div className="flex flex-col items-center mb-4">
+                {/* Avatar Section with Vibrant Glow */}
+                <div className="flex flex-col items-center mb-6">
                     <div className="relative">
-                        <div className="absolute inset-0 bg-pink-200 rounded-full blur-xl opacity-70 transform scale-110"></div>
-                        <div className="w-24 h-24 rounded-full overflow-hidden border-2 border-white shadow-sm relative z-10">
+                        {/* Soft multi-layered vibrant glow */}
+                        <div className="absolute -inset-2 bg-gradient-to-tr from-purple-600/40 via-pink-500/30 to-cyan-300/30 rounded-full blur-xl scale-110"></div>
+                        <div className="absolute -inset-2 bg-gradient-to-tr from-purple-400/50 to-pink-300/50 rounded-full blur-xl animate-pulse duration-3000"></div>
+
+                        <div className="w-32 h-32 rounded-full overflow-hidden border-4 border-white shadow-lg relative z-10 bg-white">
                             <img
-                                src={`https://api.dicebear.com/7.x/avataaars/svg?seed=${user.name}`}
+                                src={user.image}
                                 alt={user.name}
-                                className="w-full h-full object-cover"
+                                className="w-full h-full object-cover rounded-full"
                             />
                         </div>
                     </div>
@@ -35,34 +38,29 @@ const UserModal = ({ user, onClose }) => {
                 {/* Name & Role */}
                 <div className="text-center mb-6">
                     <h3 className="text-[#3A7CA5] font-bold text-2xl mb-1">{user.name}</h3>
-                    <p className="text-black font-medium">{user.role || 'Production Engineer'}</p>
-                    <p className="text-[13px] text-gray-400 mt-1 uppercase tracking-wide">{user.constituency || 'Mumbai'}</p>
+                    <p className="text-gray-600 text-sm">Constituency: {user.constituency || 'Mumbai'}</p>
                 </div>
 
                 {/* Divider */}
-                <div className="w-full h-px bg-gray-200 mb-6"></div>
+                <div className="w-full h-px bg-gray-200 mb-4"></div>
 
                 {/* Bug Score */}
                 <div className="text-center mb-6">
-                    <p className="text-gray-500 font-bold mb-1">Bug Score : <span className="text-gray-500">{user.score}</span></p>
+                    <p className="text-gray-400 text-lg">Bug Score : {user.score}</p>
                 </div>
 
                 {/* Stats & Courses */}
-                <div className="space-y-4 text-black">
+                <div className="space-y-4 text-black text-sm">
                     <div>
                         <span className="font-bold">No. of bugs : </span>
-                        <span>{user.bugsCount || 40}</span>
+                        <span>{user.issueCount}</span>
                     </div>
 
                     <div>
-                        <span className="font-bold block mb-1">Courses:</span>
-                        <p className="text-black leading-relaxed">
-                            {user?.courses?.split(';').map((course, index) => (
-                                <span key={index} className="block">
-                                    {course.trim()}
-                                </span>
-                            )) || 'Design User Experiences with Figma; Build Dynamic User Interfaces (UI) for Websites; Design Thinking for Innovation;'}
-                        </p>
+                        <span className="font-bold">Courses: </span>
+                        <span className="text-gray-800 leading-relaxed">
+                            {user.courses || 'Design User Experiences with Figma; Build Dynamic User Interfaces (UI) for Websites; Design Thinking for Innovation;'}
+                        </span>
                     </div>
                 </div>
 
