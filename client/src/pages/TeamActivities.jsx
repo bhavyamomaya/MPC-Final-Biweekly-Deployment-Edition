@@ -11,8 +11,8 @@ export default function TeamActivities() {
   const [selectedActivity, setSelectedActivity] = useState(0);
 
   return (
-    <div className='bg-[#2B5F82] h-screen '>
-      <div className="w-fulloverflow-y-scroll bg-[#F5F6FA] rounded-l-[50px] shadow-[0px_4px_7.5px_rgba(0,0,0,0.3)] p-[30px_40px] box-border relative overflow-hidden">
+    <div className="bg-[#2B5F82] min-h-screen">
+      <div className="bg-[#F7F9FB] rounded-3xl p-10 shadow-lg max-h-screen overflow-y-scroll">
         {/* Title */}
         <h1 className="font-black text-[28px] leading-[24px] tracking-[-0.005em] text-[#356F92] mb-5 mt-0">
           Team Activities

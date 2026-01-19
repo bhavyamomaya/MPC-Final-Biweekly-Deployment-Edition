@@ -14,10 +14,11 @@ const TeamStatistics = () => {
   ];
 
   return (
-    <div className="flex flex-col gap-6 h-full pb-8">
-      {/* Header */}
-      <div className="flex justify-between items-center">
-        <h1 className="text-2xl font-bold text-white">Team Statistics</h1>
+    <div className="bg-[#2B5F82] min-h-screen">
+      <div className="bg-[#F7F9FB] rounded-3xl p-10 shadow-lg max-h-screen overflow-y-scroll">
+        {/* Header */}
+        <div className="flex justify-between items-center mb-6">
+          <h1 className="text-2xl font-bold text-[#2B5F82]">Team Statistics</h1>
         <div className="flex gap-2">
             <button className="bg-[#2B5F82] hover:bg-[#1E4B6A] text-white px-4 py-2 rounded-lg flex items-center gap-2 text-sm transition-colors">
              <Filter size={16} /> Filter
@@ -29,7 +30,7 @@ const TeamStatistics = () => {
       </div>
 
       {/* Chart Section */}
-      <div className="bg-white rounded-2xl p-6 shadow-md h-[400px] flex flex-col">
+      <div className="bg-white rounded-2xl p-6 shadow-md h-[400px] flex flex-col mb-6">
         <h2 className="text-lg font-bold text-[#2B5F82] mb-4">Performance Graph</h2>
         <div className="flex-1 w-full min-h-0">
           <ResponsiveContainer width="100%" height="100%">
@@ -85,6 +86,7 @@ const TeamStatistics = () => {
                </tbody>
              </table>
         </div>
+      </div>
       </div>
     </div>
   );
