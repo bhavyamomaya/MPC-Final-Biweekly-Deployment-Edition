@@ -1,25 +1,57 @@
-import React, { useState } from "react";
-import users from "../data/dummy.json";
+import React, { useState, useEffect } from "react";
+import teamMemberScoresData from "../data/TeamMemberScores.json";
 import UserProfileCard from "../components/UserProfileCard";
 import SeverityPieChart from "../components/SeverityPieChart";
 import PerformanceComparisonChart from "../components/PerformanceComparisonChart";
 
 const TeamStatistics = () => {
-  const [selectedUser, setSelectedUser] = useState(users[0]);
+  const [users, setUsers] = useState([]);
+  const [selectedUser, setSelectedUser] = useState(null);
+
+  useEffect(() => {
+    const transformedUsers = teamMemberScoresData.teamMemberScores.map(
+      (member) => ({
+        username: member.name,
+        avatar: member.image,
+        bugScore: member.totalScore,
+        previousScore: member.previousScore,
+        course: member.courses,
+        preference: member.role,
+        severity: {
+          blocker: member.blocker,
+          critical: member.critical,
+          major: member.major,
+          minor: member.minor,
+          normal: member.normal,
+        },
+      }),
+    );
+
+    setUsers(transformedUsers);
+    if (transformedUsers.length > 0) {
+      setSelectedUser(transformedUsers[0]);
+    }
+  }, []);
+
+  if (!selectedUser) {
+    return <div>Loading...</div>;
+  }
 
   return (
-    <div className="min-h-screen bg-[#F4F7FB] p-8">
+    <div className="h-screen flex flex-col bg-[#F4F7FB] p-4 gap-4 overflow-hidden">
       {/* Top Section */}
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 h-[280px] flex-shrink-0">
         <UserProfileCard user={selectedUser} />
         <SeverityPieChart severity={selectedUser.severity} />
       </div>
 
       {/* Bottom Chart */}
-      <PerformanceComparisonChart
-        users={users}
-        onUserSelect={setSelectedUser}
-      />
+      <div className="flex-1 min-h-[360px]">
+        <PerformanceComparisonChart
+          users={users}
+          onUserSelect={setSelectedUser}
+        />
+      </div>
     </div>
   );
 };

@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useMemo, useState } from "react";
 import {
   PieChart,
   Pie,
@@ -15,34 +15,84 @@ const COLORS = {
   normal: "#3B82F6"
 };
 
+const LABELS = {
+  blocker: "Blocker",
+  critical: "Critical",
+  major: "Major",
+  minor: "Minor",
+  normal: "Normal"
+};
+
 const SeverityPieChart = ({ severity }) => {
-  const data = Object.entries(severity).map(([key, value]) => ({
-    name: key,
-    value
-  }));
+  const [activeIndex, setActiveIndex] = useState(null);
+
+  const data = useMemo(() =>
+    Object.entries(severity).map(([key, value]) => ({
+      name: LABELS[key],
+      key,
+      value
+    })),
+  [severity]);
+
+  const total = data.reduce((sum, d) => sum + d.value, 0);
 
   return (
-    <div className="bg-white rounded-2xl p-6 shadow h-[280px]">
-      <h3 className="font-bold text-[#2B5F82] mb-4">
+    <div className="bg-white rounded-2xl p-1 shadow h-full flex flex-col">
+      <h3 className="font-bold text-[#2B5F82] mb-2">
         Bug Severity Breakup
       </h3>
 
-      <ResponsiveContainer width="100%" height="100%">
-        <PieChart>
-          <Pie
-            data={data}
-            dataKey="value"
-            innerRadius={60}
-            outerRadius={90}
-            paddingAngle={4}
-          >
-            {data.map((entry) => (
-              <Cell key={entry.name} fill={COLORS[entry.name]} />
-            ))}
-          </Pie>
-          <Tooltip />
-        </PieChart>
-      </ResponsiveContainer>
+      <div className="flex-1 min-h-0 relative">
+        <ResponsiveContainer width="100%" height="100%">
+          <PieChart>
+            <Pie
+              data={data}
+              dataKey="value"
+              innerRadius={65}
+              outerRadius={88}
+              paddingAngle={4}
+              activeIndex={activeIndex}
+              activeOuterRadius={110}
+              onMouseEnter={(_, index) => setActiveIndex(index)}
+              onMouseLeave={() => setActiveIndex(null)}
+            >
+              {data.map((entry) => (
+                <Cell key={entry.key} fill={COLORS[entry.key]} />
+              ))}
+            </Pie>
+
+            <Tooltip
+              formatter={(value, name) => {
+                const percent = ((value / total) * 100).toFixed(1);
+                return [`${value} (${percent}%)`, name];
+              }}
+            />
+          </PieChart>
+        </ResponsiveContainer>
+
+        {/* CENTER LABEL */}
+        <div className="absolute inset-0 flex flex-col items-center justify-center pointer-events-none">
+          <p className="text-xs text-gray-500">Total Bugs</p>
+          <p className="text-2xl font-bold text-[#2B5F82]">
+            {total}
+          </p>
+        </div>
+      </div>
+
+      {/* LEGEND */}
+      <div className="grid grid-cols-2 gap-x-4 gap-y-1 mt-2 text-xs">
+        {data.map((d) => (
+          <div key={d.key} className="flex items-center gap-2">
+            <span
+              className="w-3 h-3 rounded-full"
+              style={{ backgroundColor: COLORS[d.key] }}
+            />
+            <span className="text-gray-600">
+              {d.name}: <b>{d.value}</b>
+            </span>
+          </div>
+        ))}
+      </div>
     </div>
   );
 };

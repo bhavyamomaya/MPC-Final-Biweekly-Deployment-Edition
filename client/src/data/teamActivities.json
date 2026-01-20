@@ -4,64 +4,73 @@
             "id": 1,
             "name": "MPC",
             "title": "Member of Parliament's Corner",
+            "image": "src/assets/mpc-banner.png",
             "description": "MPC is Members of Parliament's corner. It has views for Admin, Senior Leader, MP, and Citizen. It provides insights on Seva activities, with MPs earning scores based on initiatives, and events.",
-            "details": "MPC User Story Review for Sprint 15 (Admin View - Leaderboard tabs)\nPerformed 7 rounds of sanities on UAT against the new User Story\nPerformed 78 rounds of daily sanity on production environment\nRegression Testing\nWrote test case scenarios for Admin Leaderboard tabs\nTest Cases Created: 59\nTest Cases Updated: 142\nTest Cases Deleted: 0\nTotal Number of Test Cases: 2,693 (~200 TC per member)"
+            "details": "1. MPC User Story Review for Sprint 15 (Admin View - Leaderboard tabs)\n2. Performed 7 rounds of sanities on UAT against the new User Story\n3. Performed 78 rounds of daily sanity on production environment\n4. Regression Testing\n   a. Wrote test case scenarios for Admin Leaderboard tabs\n   b. Test Cases Created: 59\n   c. Test Cases Updated: 142\n   d. Test Cases Deleted: 0\n   e. Total Number of Test Cases: 2,693 (~200 TC per member)"
         },
         {
             "id": 2,
             "name": "Daily Prod Sanity",
             "title": "Daily Prod Sanity",
-            "description": "Daily production sanity testing ensures that critical functionalities are verified on the production environment every day.",
-            "details": "Daily Production Sanity Testing\nPerformed 78 rounds of daily sanity on production environment\nCritical flows verified:\n- Login/Authentication\n- Dashboard Loading\n- User Profile Management\n- Report Generation\n- Data Sync Validation\nTotal defects found: 12\nDefects resolved: 10\nPending fixes: 2"
+            "image": "src/assets/daily-prod-sanity.png",
+            "description": "Daily production sanity checks were performed for five NaMo engagement modules",
+            "details": "1. Conducted by Manoj.Inbarajan(SPOC)\n2. Performed 14 rounds of daily prod sanity on five different NM app engagements :\n   a. Heritage module\n   b. BJP Journey\n   c. Mudra\n   d. App Revamp\n   e. NaMo AI"
         },
         {
             "id": 3,
             "name": "NaMo Transcript",
-            "title": "NaMo Transcript",
-            "description": "NaMo Transcript handles transcription services for various NaMo related content and communications.",
-            "details": "NaMo Transcript Testing Activities\nVerified transcription accuracy for 50+ audio files\nTested multi-language support:\n- Hindi\n- English\n- Regional languages\nAPI Integration Testing completed\nPerformance benchmarking done\nTest Cases Created: 45\nTest Cases Passed: 43\nDefects Logged: 5"
+            "title": "Namo Transcript",
+            "image": "src/assets/namo-transcript.png",
+            "description": "Namo Transcript is an AI powered web application which allows user to upload audio/video files and generate transcript in multiple languages such as Hindi, Gujarati and English",
+            "details": "1. Reviewed the NM Transcript application\n2. Reviewed the user stories and figma design\n3. Performed 4 rounds of Exploratory testing and UAT Sanity\n4. Generated transcriptions for over 40 videos by Anushree1.Shukla, Devraj3.Singh, Mridul.Upadhya, Nikita.Sonawane, Rishabh.Kanaujiya, Sakshi1.Rai\n5. Word Error Rate Calculation performed 4 times by Shubham2.Joshi, Nikita.Sonawane, Nikita.Suhane, Rishabh.Kanaujiya, Umakant.Patil, Bhavya.Momaya"
         },
         {
             "id": 4,
             "name": "NaMo AI",
             "title": "NaMo AI",
-            "description": "NaMo AI is an artificial intelligence platform for various automated tasks and insights.",
-            "details": "NaMo AI Platform Testing\nAI Model validation completed\nChatbot response accuracy: 94%\nTested features:\n- Natural Language Processing\n- Intent Recognition\n- Response Generation\n- Context Handling\nTest Cases Created: 78\nTest Cases Executed: 75\nPass Rate: 96%"
+            "image": "src/assets/namo-ai.png",
+            "description": "An AI-powered chatbot within the NaMo mobile application and the official website narendramodi.in, designed to provide intelligent responses based on user-submitted prompts related to the Government of India under Prime Minister Narendra Modi.",
+            "details": "1. Performed 11 rounds of Prod and UAT Sanity\n2. Performed RFUs\n3. Reviewed user stories\n4. Performed 5 rounds of Incremental Testing\n5. Performed incremental prompt testing on the new POC logic"
         },
         {
             "id": 5,
             "name": "NaMo AI Daily check",
             "title": "NaMo AI Daily Check",
-            "description": "Daily automated checks for NaMo AI platform to ensure system health and performance.",
-            "details": "NaMo AI Daily Health Checks\nAutomated test execution: 150 runs/day\nSystem uptime verified: 99.9%\nAPI response time: < 200ms\nDatabase sync validation\nCache performance monitoring\nAlert system verification\nDaily reports generated: 30\nAnomalies detected: 3\nIssues escalated: 1"
+            "image": "src/assets/namo-ai-daily-check.png",
+            "description": "An AI-powered chatbot within the NaMo mobile application and the official website narendramodi.in, designed to provide intelligent responses based on user-submitted prompts related to the Government of India under Prime Minister Narendra Modi.",
+            "details": "1. Completed 119 NaMo AI Daily Check Production sanity tests.\n2. Ran Approx 7000+ prompts to assess whether the chatbot possessed adequate information on current affairs"
         },
         {
             "id": 6,
             "name": "NM App Revamp",
             "title": "NM App Revamp",
-            "description": "The NM App Revamp project focuses on modernizing and enhancing the NaMo mobile application.",
-            "details": "NM App Revamp Testing\nUI/UX Testing completed\nNew features tested:\n- Redesigned Dashboard\n- Enhanced Navigation\n- Push Notifications\n- Offline Mode\n- Performance Improvements\nTest Cases Created: 120\nRegression Testing: Complete\nDevice compatibility verified: 25+ devices\nOS versions tested: Android 10-14, iOS 14-17"
+            "image": "src/assets/nm-app-revamp.png",
+            "description": "NM App Revamp is a reel-based module on the NaMo app that highlights recent activities of Prime Minister Narendra Modi. It features sections like Quick TV, News, Media Coverage, Mann Ki Baat, Volunteer, Infographics, and Know The Man.",
+            "details": "1. Performed 2 rounds of Smoke testing\n2. Performed 3 rounds of Click generation\n3. Checked happy flow"
         },
         {
             "id": 7,
             "name": "11th Anniversary",
             "title": "11th Anniversary",
-            "description": "Special project for celebrating the 11th anniversary with various activities and events.",
-            "details": "11th Anniversary Event Testing\nLanding page verified\nEvent registration flow tested\nLive streaming integration checked\nFeatures tested:\n- Event countdown timer\n- Registration forms\n- Gallery updates\n- Social media integration\nLoad testing completed\nExpected users: 100,000+\nStress test passed"
+            "image": "src/assets/11th-anniversary.png",
+            "description": "11th Anniversary Module is an engagement-based program where users earn points and badges by completing activities. It includes five components like daily tasks, quizzes, and surveys. Levels unlock one after the other, only upon completing the previous one.",
+            "details": "1. Performed 4 rounds of Post-deployment testing by Anushree1.Shukla, Bhavya.Momaya, Dhiraj.Kunder, Avinash10.Gupta, Nikita.Sonawane, Rishabh.Kanaujiya, Sanjeev2.Prajapati, Mridul.Upadhya, Umakant.Patil"
         },
         {
             "id": 8,
             "name": "Jio Genie",
-            "title": "Jio Genie",
-            "description": "Jio Genie is an AI-powered assistant for Jio services and customer support.",
-            "details": "Jio Genie Testing Activities\nVoice assistant testing completed\nNatural language understanding: 92%\nFeatures validated:\n- Voice commands\n- Service queries\n- Bill payments\n- Plan recommendations\n- Troubleshooting assistance\nIntegration testing with Jio services\nTest Cases: 85\nPassed: 82\nFailed: 3"
+            "title": "JioGenie",
+            "image": "src/assets/jio-genie.png",
+            "description": "Jio Genie is an AI-powered virtual assistant that handles incoming calls from unknown numbers. It filters spam or fraud calls and routes legitimate ones to the user. A live transcript is generated during the conversation.",
+            "details": "1. Performed 9 rounds of exploratory testing\n2. Offered suggestions and Provided observations through Weekly Feedback Form"
         },
         {
             "id": 9,
             "name": "Extra Activities",
             "title": "Extra Activities",
-            "description": "Additional activities and projects that support the main initiatives.",
-            "details": "Additional Testing Activities\nDocumentation updates\nKnowledge base articles created: 15\nTraining sessions conducted: 3\nTeam coordination meetings: Weekly\nCross-project support provided\nTest environment maintenance\nTool upgrades and configurations\nSprint planning participation\nRetrospective insights shared"
+            "image": "src/assets/extra-activities.png",
+            "description": "",
+            "details": "1. Vikas Yatra - Umakant.Patil\n2. Revamp & Design Review of Narendra Modi App (New UI) - Manoj.Inbarajan\n3. JioWorkspace - MPC Team: Performed one round of testing"
         }
     ],
     "sanityCount": {
