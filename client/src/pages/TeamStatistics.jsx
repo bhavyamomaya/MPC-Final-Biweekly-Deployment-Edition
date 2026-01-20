@@ -34,11 +34,14 @@ const TeamStatistics = () => {
   }, []);
 
   if (!selectedUser) {
-    return <div>Loading...</div>;
+    return <div></div>;
   }
 
   return (
-    <div className="h-screen flex flex-col bg-[#F4F7FB] p-4 gap-4 overflow-hidden">
+    <div className="h-screen flex flex-col bg-[#F4F7FB] p-10 gap-4 overflow-y-scroll rounded-3xl">
+      <h1 className="font-black text-[28px] leading-[24px] tracking-[-0.005em] text-[#356F92] mb-5 mt-0">
+        Team Statistics
+      </h1>
       {/* Top Section */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 h-[280px] flex-shrink-0">
         <UserProfileCard user={selectedUser} />

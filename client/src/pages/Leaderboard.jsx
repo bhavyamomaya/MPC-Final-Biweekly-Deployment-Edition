@@ -34,9 +34,9 @@ const Leaderboard = () => {
     <div className="page-container bg-[#F7F9FB] rounded-3xl p-10 shadow-lg h-full overflow-y-auto">
 
         {/* Page Title */}
-        <h2 className="text-[#2F6F99] text-3xl font-bold mb-10 ml-12">
-          Leaderboard
-        </h2>
+        <h1 className="font-black text-[28px] leading-[24px] tracking-[-0.005em] text-[#356F92] mb-5 ml-5">
+        Leaderboard
+      </h1>
 
         {/* Top Cards */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-y-10 mb-16 justify-items-center w-full mx-auto">

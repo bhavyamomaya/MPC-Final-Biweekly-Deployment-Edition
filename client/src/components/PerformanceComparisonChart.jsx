@@ -14,7 +14,7 @@ const PerformanceComparisonChart = ({ users, onUserSelect }) => {
 const chartData = [...users]
   .sort((a, b) => b.bugScore - a.bugScore) // DESCENDING
   .map((user) => ({
-    name: user.username,
+    name: user.username.split(".")[0],
     previous: user.previousScore,
     current: user.bugScore,
     rawUser: user
@@ -38,7 +38,7 @@ const chartData = [...users]
         <ResponsiveContainer width="100%" height="100%">
           <BarChart
             data={chartData}
-            margin={{ top: 20, right: 30, left: 20, bottom: 60 }}
+            margin={{ top: 20, right:10, left: -20, bottom: 20 }}
           >
             <CartesianGrid strokeDasharray="3 3" />
             <XAxis
@@ -75,10 +75,6 @@ const chartData = [...users]
           </BarChart>
         </ResponsiveContainer>
       </div>
-
-      <p className="text-center text-sm text-gray-500 mt-4">
-        Hover or click a bar to view user details
-      </p>
     </div>
   );
 };

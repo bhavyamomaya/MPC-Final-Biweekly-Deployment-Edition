@@ -32,13 +32,13 @@ const SeverityPieChart = ({ severity }) => {
       key,
       value
     })),
-  [severity]);
+    [severity]);
 
   const total = data.reduce((sum, d) => sum + d.value, 0);
 
   return (
-    <div className="bg-white rounded-2xl p-1 shadow h-full flex flex-col">
-      <h3 className="font-bold text-[#2B5F82] mb-2">
+    <div className="bg-white rounded-2xl p-2 shadow h-full flex flex-col">
+      <h3 className="font-bold text-[#2B5F82] w-fit  px-2">
         Bug Severity Breakup
       </h3>
 
@@ -48,8 +48,8 @@ const SeverityPieChart = ({ severity }) => {
             <Pie
               data={data}
               dataKey="value"
-              innerRadius={65}
-              outerRadius={88}
+              innerRadius={55}
+              outerRadius={83}
               paddingAngle={4}
               activeIndex={activeIndex}
               activeOuterRadius={110}
@@ -66,6 +66,14 @@ const SeverityPieChart = ({ severity }) => {
                 const percent = ((value / total) * 100).toFixed(1);
                 return [`${value} (${percent}%)`, name];
               }}
+              contentStyle={{
+                backgroundColor: 'white',
+                border: '1px solid #e5e7eb',
+                borderRadius: '8px',
+                boxShadow: '0 4px 6px -1px rgb(0 0 0 / 0.1)',
+                zIndex: 9999
+              }}
+              wrapperStyle={{ zIndex: 9999 }}
             />
           </PieChart>
         </ResponsiveContainer>
@@ -80,7 +88,7 @@ const SeverityPieChart = ({ severity }) => {
       </div>
 
       {/* LEGEND */}
-      <div className="grid grid-cols-2 gap-x-4 gap-y-1 mt-2 text-xs">
+      <div className="grid grid-cols-2 gap-x-4 gap-y-1 mt-2 text-xs px-2">
         {data.map((d) => (
           <div key={d.key} className="flex items-center gap-2">
             <span

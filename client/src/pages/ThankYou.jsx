@@ -48,10 +48,6 @@ const ThankYou = () => {
                         Visit Official Product
                     </button>
                 </div>
-
-                <div className="mt-12 opacity-40">
-                    <p className="text-xs text-white uppercase tracking-[0.2em]">TeamBoard Project</p>
-                </div>
             </div>
 
             {/* Floating Sparkles */}

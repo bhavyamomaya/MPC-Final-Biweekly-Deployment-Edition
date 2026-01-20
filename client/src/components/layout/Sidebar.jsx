@@ -11,7 +11,7 @@ const Sidebar = () => {
 
   const navItems = [
     {
-      path: '/',
+      path: '/leaderboard',
       label: 'Leaderboard',
       icon: Award
     },
@@ -28,7 +28,7 @@ const Sidebar = () => {
   ];
 
   return (
-    <div className="w-80 bg-[#2B5F82] text-white flex flex-col h-screen fixed md:relative z-10 shrink-0">
+    <div className="w-72 bg-[#2B5F82] text-white flex flex-col h-screen fixed md:relative z-10 shrink-0">
       {/* User Profile Section */}
       <div className="p-6 flex flex-col items-center border-b border-[#3A7CA5]">
         <div className="w-16 h-16 rounded-full bg-slate-200 mb-3 overflow-hidden">

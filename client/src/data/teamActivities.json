@@ -42,7 +42,7 @@
         },
         {
             "id": 6,
-            "name": "NM App Revamp",
+            "name": "NM App Revamp (Trending)   ",
             "title": "NM App Revamp",
             "image": "src/assets/nm-app-revamp.png",
             "description": "NM App Revamp is a reel-based module on the NaMo app that highlights recent activities of Prime Minister Narendra Modi. It features sections like Quick TV, News, Media Coverage, Mann Ki Baat, Volunteer, Infographics, and Know The Man.",
@@ -70,7 +70,7 @@
             "title": "Extra Activities",
             "image": "src/assets/extra-activities.png",
             "description": "",
-            "details": "1. Vikas Yatra - Umakant.Patil\n2. Revamp & Design Review of Narendra Modi App (New UI) - Manoj.Inbarajan\n3. JioWorkspace - MPC Team: Performed one round of testing"
+            "details": "1. Vikas Yatra - Umakant.Patil\n2. Revamp & Design Review of Narendra Modi App (New UI) - Manoj.Inbarajan\n3. JioWorkspace - MPC Team: Performed one round of testing\n4. JioMosaic - Umakant.Patil and Omkar Ghodake"
         }
     ],
     "sanityCount": {

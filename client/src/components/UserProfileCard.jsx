@@ -24,10 +24,7 @@ const UserProfileCard = ({ user }) => {
             {user.username}
           </h2>
 
-          <p className="text-sm text-gray-600 mt-2 leading-snug">
-            <span className="font-semibold text-gray-800">Course:</span>{" "}
-            {user.course}
-          </p>
+          
 
           <p className="text-sm text-gray-600 mt-1">
             <span className="font-semibold text-gray-800">Preference:</span>{" "}
@@ -40,13 +37,13 @@ const UserProfileCard = ({ user }) => {
               <p className="text-xs text-gray-400 uppercase tracking-wide">
                 Current Score
               </p>
-              <p className="text-3xl font-bold text-gray-900 leading-none">
+              <p className="text-3xl font-bold text-gray-900 leading-none mt-1">
                 {user.bugScore}
               </p>
             </div>
 
             <div>
-              <p className="text-xs text-gray-400 uppercase tracking-wide">
+              <p className="text-xs text-gray-400 uppercase tracking-wide mt-1">
                 Previous
               </p>
               <p className="text-sm text-gray-600">
